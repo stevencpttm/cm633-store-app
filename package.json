@@ -10,7 +10,8 @@
     "embeddings:prepare": "node --env-file-if-exists=.env.local scripts/prepare-embeddings.js",
     "rag:index": "node --env-file-if-exists=.env.local scripts/index-guide.js",
     "products:inspect": "node --env-file-if-exists=.env.local scripts/inspect-products.js",
-    "test-vector": "node --env-file-if-exists=.env.local scripts/test-vector.js"
+    "test-vector": "node --env-file-if-exists=.env.local scripts/test-vector.js",
+    "test-chunks": "node --env-file-if-exists=.env.local scripts/test-chunks.js"
   },
   "dependencies": {
     "next": "16.4.6",
