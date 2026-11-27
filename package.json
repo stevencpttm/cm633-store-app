@@ -1,0 +1,23 @@
+{
+  "name": "cm633-vector-store-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3000",
+    "build": "next build",
+    "start": "next start",
+    "embeddings:prepare": "node --env-file-if-exists=.env.local scripts/prepare-embeddings.js",
+    "rag:index": "node --env-file-if-exists=.env.local scripts/index-guide.js",
+    "products:inspect": "node --env-file-if-exists=.env.local scripts/inspect-products.js",
+    "test-vector": "node --env-file-if-exists=.env.local scripts/test-vector.js"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "engines": {
+    "node": ">=24.14.0"
+  }
+}
